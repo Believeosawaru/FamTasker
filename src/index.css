@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+button {
+    cursor: pointer;
+    font-family: "Work Sans", sans-serif;
+}
+
+a {
+    font-family: "Work Sans", sans-serif;
+}
+
+.marriweather {
+    font-family: "Faustina", serif;
+}
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+}
+
+.mono-trust {
+     font-family: "Momo Trust Display", sans-serif;
+}
+
+.text-primary {
+    color: #FF9A3E
+}
+
+.bg-primary {
+    background: #FF9A3E;
+}
+
+.text-secondary {
+    color: #2c3e50;
+}
+
+.bg-secondary {
+    background: #2c3e50;
+}

@@ -1,0 +1,13 @@
+.slick-dots li button:before {
+  font-size: 10px;
+  color: #f59e0b;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #fbbf24;
+}
+
+
+.slick-slide:last-child > div {
+  margin-right: 0;
+}
