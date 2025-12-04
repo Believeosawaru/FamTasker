@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import Testimonials from "../components/Testimonials/Testimonials";
 import FAQ from "../components/FAQs/Faqs";
-import Blogs from "../components/Blogs/blogs";
+import Blogs from "../components/Blogs/Blogs";
 import Footer from "../components/Footer";
 
 import personOne from "../assets/person-pic-1.jpg"
