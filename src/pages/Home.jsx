@@ -1,6 +1,6 @@
 import Navbar from "../components/Navbar";
 import Testimonials from "../components/Testimonials/Testimonials";
-import FAQ from "../components/FAQs/faqs";
+import FAQ from "../components/FAQs/Faqs";
 import Blogs from "../components/Blogs/blogs";
 import Footer from "../components/Footer";
 
