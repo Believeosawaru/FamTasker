@@ -61,8 +61,8 @@ const Footer = () => {
 
       <div className="mt-10 text-center">
         <hr className="border-gray-600 mb-4"/>
-        <p className="text-gray-100">Developed with ❤ by <a className="underline" href="https://mail.google.com/mail/?view=cm&fs=1&to=YOUREMAIL@example.com&su=Website%2FApp+Project+Inquiry&body=Hi%2C+I%27m+interested+in+getting+a+website+or+app+developed.+Please+share+more+details.
-"> Believe Osawaru </a>(Website and Mobile App Developer)</p>
+        <p className="text-gray-100">Developed with ❤ by <a className="underline" href="https://mail.google.com/mail/?view=cm&fs=1&to=nevoratechnologies@gmail.com&su=Website%2FApp+Project+Inquiry&body=Hi%2C+I%27m+interested+in+getting+a+website+or+app+developed.+Please+share+more+details.
+"> Nevora Technologies </a>(Website and Mobile App Development Agency)</p>
       </div>
     </footer>
   );
